@@ -3,7 +3,7 @@
 
 package:
   name: r-flowchart
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1018738f7e8499406ec37c5532c5fe45a326ce99116317286481aa006aac8f1a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
